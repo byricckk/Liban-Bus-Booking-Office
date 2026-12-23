@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liban Bus Booking Office</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">LIBAN <span>BUS</span></h2>
+            <ul class="nav-links">
+                <li> <a href="#home">Home</a> </li>
+                <li> <a href="#booking">Book Ticket</a> </li>
+                <li> <a href="#about">About Us</a> </li>
+                <li> <a href="#contact">Contact</a> </li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Travel Safely. Travel comfortably.</h1>
+            <p>
+                Welcome to Liban Bus Booking Office.
+                Your journey, our priority.
+            </p>
+
+            <a href="#booking" class="btn">Book Your Ticket</a>
+        </div>
+    </section>
+
+    <section class="booking" id="booking">
+
+        <h2>Book Your Bus Ticket</h2>
+        <p>Plan your journey with Liban Bus.</p>
+
+        <form id="bookingForm">
+            <div class="form-group">
+                <label for="from">From</label>
+                <input type="text" id="from" placeholder="Departure location" required>
+            </div>
+
+            <div class="form-group">
+                <label for="to">To</label>
+                <input type="text" id="to" placeholder="Destination" required>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Travel Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="seats">Number of Passengers</label>
+                <input type="number" id="seats" min="1" max="10" value="1" required>
+            </div>
+
+            <div class="form-group">
+                <label for="name">Passenger Full Name</label>
+                <input type="text" id="name" placeholder="Enter full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="e.g. 07XXXXXXXX" required>
+            </div>
+
+            <button type="submit" class="btn">Continue Booking</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+
+        <div class="section-heading">
+            <h2>Why Choose Liban Bus?</h2>
+            <p>Your comfort and satisfaction matter to us.</p>
+        </div>
+
+        <div class="features-container">
+
+            <div class="feature-card">
+                <div class="feature-icon">🚌</div>
+                <h3>Comfortable Travel</h3>
+                <p>Enjoy a comfortable journey with Liban Bus.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📞</div>
+                <h3>Easy Booking</h3>
+                <p>Request your bus ticket conveniently from anywhere.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Customer Support</h3>
+                <p>Our customer care team is available to assist you.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Liban Bus</h2>
+        <p>
+            Liban Bus Booking Office is committed to providing convenient, reliable and comfortable bus travel.
+            We make planning your journey simple and easy.
+        </p>
+    </section>
+
+    <!-- Customer Care Section -->
+<section class="contact" id="contact">
+
+    <div class="section-heading">
+        <h2>We're Here to Help</h2>
+        <p>Have questions about your journey? Talk to our customer care team.</p>
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Call Us</h3>
+            <p>Speak directly with our customer care team.</p>
+            <a href="tel:+254734206090" class="contact-btn">
+                Call Now
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <h3>WhatsApp</h3>
+            <p>Send us your booking enquiries through WhatsApp.</p>
+            <a href="https://wa.me/254734206090"
+               target="_blank" class="contact-btn">
+                Chat With Us
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+    <footer>
+        <p>&copy;2026 Liban Bus Booking Office. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,397 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #222;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #071b33;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #25c5d9;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #25c5d9;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(rgba(3, 18, 35, 0.75),
+        rgba(3, 18, 35, 0.75)),
+        url("liban.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+}
+
+.hero-content {
+    color: white;
+    max-width: 650px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #16b9d0;
+    color: #071b33;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #0b91a7;
+    color: white;
+}
+
+/* Booking Section */
+.booking {
+    background: white;
+    max-width: 950px;
+    margin: -45px auto 50px;
+    position: relative;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+}
+
+.booking h2,
+.about h2,
+.contact h2 {
+    color: #071b33;
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+.booking > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#bookingForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100%;
+}
+
+#bookingForm button {
+    grid-column: 1 / -1;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 60px 10%;
+    background-color: #edf3f8;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 60px 10%;
+    background: white;
+}
+
+.contact p {
+    margin: 12px 0;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background: #071b33;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 400px;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .booking {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    #bookingForm {
+        grid-template-columns: 1fr;
+    }
+}
+
+#message {
+    margin-top: 25px;
+    padding:20px;
+    background-color: #edf8f5;
+    border-left: 4px solid  #087b45;
+    border-radius: 6px;
+    line-height: 1.8;
+    white-space: pre-line;
+    font-weight: 500;
+}
+
+#bookingForm input:focus {
+    outline:none;
+    border-color:#16b9d0;
+    box-shadow: 0 0 5px rgba(22, 185, 208,0.3);
+}
+
+.why-us {
+    padding:70px 7%;
+    background: white;
+}
+
+.features-container {
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:25px;
+}
+
+.feature-card {
+    padding:30px 22px;
+    text-align:center;
+    background-color:#f5f7fa;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.feature-card h3 {
+    color:#071b33;
+    margin-bottom:12px;
+}
+
+.feature-card p {
+    color:#666;
+    line-height:1.7;
+}
+
+@media (max-width:768px) {
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact {
+    padding:70px 7%;
+    background-color: #edf3f8;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width:800px;
+    margin:auto;
+}
+
+.contact-card {
+    background: white;
+    padding:35px 25px;
+    text-align:  center;
+    border-radius:12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.contact-icon {
+    font-size:40px;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    color:#071b33;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color:#666;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.contact-btn {
+    display:inline-block;
+    background: #16b9d0;
+    color:#071b33;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #071b33;
+    color:white;
+}
+@media (max-width: 768px) {
+    .contact-container{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Final Mobile Improvemets */
+@media (max-width: 768px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap:20px;
+    }
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+    .nav-links a {
+        font-size:13px;
+    }
+    .hero {
+        min-height: 380px;
+        padding:40px 5%
+    }
+    .hero-content h1 {
+        font-size:32px;
+    }
+    .hero-content p {
+        font-size: 16px;
+    }
+    .booking{
+        margin:20px 12px;
+        padding:25px 18px;
+    }
+    .booking h2,
+    .about h2,
+    .contact h2 {
+        font-size: 24px;
+    }
+    .about,
+    .contact,
+    .why-us {
+        padding:45px 6%;
+    }
+    .section-heading h2 {
+        font-size:25px;
+    }
+    footer{
+        font-size:13px;
+    }
+}
